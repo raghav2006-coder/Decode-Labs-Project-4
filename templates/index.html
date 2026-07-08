@@ -1,0 +1,35 @@
+<!DOCTYPE html>
+<html>
+<head>
+    <title>AI Code Reviewer</title>
+</head>
+<body>
+
+<h1>🤖 Intelligent Code Reviewer</h1>
+
+<form method="POST">
+
+    <label>Paste Your Code</label>
+    <br><br>
+
+    <textarea
+        name="code"
+        rows="18"
+        cols="90"
+        placeholder="Paste your Python code here..."></textarea>
+
+    <br><br>
+
+    <input type="submit" value="Analyze Code">
+    {% if result %}
+
+<h2>Analysis Result</h2>
+
+<pre>{{ result }}</pre>
+
+{% endif %}
+
+</form>
+
+</body>
+</html>
